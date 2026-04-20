@@ -369,7 +369,8 @@ Open a second terminal and run:
 Windows:
 
 ```powershell
-.venv\Scripts\streamlit.exe run streamlit_app/app.py
+.venv\Scripts\activate
+streamlit run streamlit_app/app.py
 ```
 
 macOS/Linux:
